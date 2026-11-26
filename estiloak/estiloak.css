@@ -125,15 +125,15 @@ section { scroll-margin-top: 7rem; }
   display: inline-block;
   padding: 0.55rem 1rem;
   border-radius: 3rem;
-  color: #14263f;
+  color: #ff0000;
   font-weight: bold;
   font-size: 0.95rem;
   text-decoration: none;
   transition: 0.3s;
 }
-.menu-estekak:hover { background-color: #eef4ff; color: #0a5ccf; }
-.menu-estekak:focus { outline: 3px solid #0a6cf5; }
-.menu-aktiboa { background-color: #eef4ff; color: #0a5ccf; }  /* página actual */
+.menu-estekak:hover { background-color: #eef4ff; color: #ff0000; }
+.menu-estekak:focus { outline: 3px solid #ff0000; }
+.menu-aktiboa { background-color: #eef4ff; color: #ff0000; }  /* página actual */
 
 /* "Saioa hasi" como botón azul */
 .menu-saioa { background-color: #0a6cf5; color: #ffffff; }
